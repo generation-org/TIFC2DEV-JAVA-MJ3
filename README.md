@@ -13,9 +13,7 @@ Implement the `BankAccount` class to pass the beginner tasks.
    - Negative deposit/withdrawal
 
 ## How to Run
-Compile and run tests with Gradle:
-
+Run tests locally with:
 ```bash
-./gradlew test    # macOS/Linux
-gradlew.bat test  # Windows
+gradle test
 ```
